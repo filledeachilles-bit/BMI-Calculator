@@ -1,0 +1,50 @@
+body {
+    font-family: sans-serif;
+    background-color: #e8f0ff;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 90%;
+    padding: 6px;
+    margin: 6px 0;
+    border: 1px solid #aaa;
+}
+
+button {
+    padding: 6px 15px;
+    margin-top: 10px;
+    background-color: tomato;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: red;
+}
+
+.result {
+    margin-top: 15px;
+    font-size: 14px;
+}
